@@ -1,0 +1,11 @@
+# Secrets, logs, and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+
+# Editor and OS metadata
+.vscode/
+Thumbs.db
+.DS_Store
