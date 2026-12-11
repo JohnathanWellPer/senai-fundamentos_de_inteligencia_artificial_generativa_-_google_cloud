@@ -1,110 +1,170 @@
 <div align="center">
-  <h1>PromptCraft Pro</h1>
+  <h1>PromptCraft</h1>
   <p>
-    <em>Generative AI Prompt Builder | SENAI - Generative AI Foundations - Google Cloud</em><br>
-    <em>Construtor de Prompts Estruturados para IA | SENAI - Fundamentos de Inteligência Artificial Generativa - Google Cloud</em>
+    <em>Structured Generative AI Prompt Engineering Builder — Applied Cloud &amp; AI (SENAI · Google Cloud)</em><br>
+    <em>Construtor Estruturado de Prompts para IA Generativa — Cloud &amp; IA Aplicadas (SENAI · Google Cloud)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+    <a href="https://cloud.google.com/docs"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> Project developed as a practical implementation for the "Generative AI Foundations" course (Google Cloud) by SENAI. The academic objective was to understand how Large Language Models (LLMs) operate and how to mitigate risks like "AI Hallucinations" through proper prompt engineering, transitioning from Zero-shot to Few-shot learning paradigms.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Eliminate vague one-line prompts that produce inconsistent or hallucinated LLM outputs. | Apply **SENAI · Google Cloud Generative AI** prompt anatomy (Persona, Objective, Context, Format). | Client-side builder validating required context before assembling copy-ready prompts. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Grounded in **SENAI · Fundamentals of Generative AI (Google Cloud)**, PromptCraft turns prompt-engineering theory into a **structured 4-field builder** (`Persona`, `Objective`, `Context`, `Format`) with validation and instant clipboard copy.
 
-An autonomous client-side web tool designed for professionals and teams interacting with LLMs (such as ChatGPT or Gemini). PromptCraft Pro replaces poorly structured open-text prompts by enforcing a mandatory architectural form: Persona, Objective, Context, Format, and Examples.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.html` | 4-pillar prompt form and live preview container | `DOM layout` |
+| `style.css` | Modern dark UI and action buttons | `UI styles` |
+| `app.js` | Field validation, prompt assembly, clipboard copy, and reset | `generatePrompt, copyPrompt, clearFields` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-The system's logic was built using Vanilla JavaScript to stringently enforce AI governance and prompt best practices:
+```mermaid
+flowchart LR
+    Fields["Persona + Objective + Context + Format"] --> Val["generatePrompt()"]
+    Val --> Out["Structured Prompt Preview"]
+    Out --> Copy["copyPrompt()"]
+```
 
-1. **Context Enforcement:** The JS engine blocks prompt generation if the core 'Objective' and 'Context' fields are missing. This is a hard-coded mitigation strategy against AI hallucinations, forcing the user to ground the prompt in actual data rather than relying on the LLM's generic training weights.
-2. **Dynamic Templating:** Leverages ES6 Template Literals to systematically concatenate non-empty fields into a highly legible, sectioned text block recognized efficiently by Transformer-based architectures.
-3. **Few-Shot Learning Integration:** By providing an optional 'Examples' block, the tool allows users to structurally pivot the prompt from a generic "Zero-Shot" instruction to a highly accurate "Few-Shot" pattern-matching request.
-4. **Clipboard API Integration:** Native `navigator.clipboard.writeText()` API allows users to copy the engineered prompt with a single click and immediate UX feedback.
+</details>
 
-<br/>
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Fill["Fill Prompt Fields"] --> Guard{"Context & Objective present?"}
+    Guard -- No --> Warn["Alert missing required context"]
+    Guard -- Yes --> Build["Assemble delimited prompt & enable Copy"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `generatePrompt()` | Non-empty Objective and Context | Outputs structured multi-section prompt | Blocks incomplete prompt generation |
+| `copyPrompt()` | Generated prompt text | Copies to clipboard | Provides instant copy confirmation |
+| `clearFields()` | Any form state | Resets all inputs and preview | Clean slate for next prompt |
 
 ## How to Run (Local Deploy)
 
-As a native web application, the system requires no installation of packages, dependencies, databases, or servers.
+```powershell
+start index.html
+```
 
-1. Clone this repository or download the files.
-2. Navigate to the folder and double-click the `index.html` file.
-3. The interface will automatically open in your default web browser, fully ready for interactions and testing.
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
 
-<br/>
-<hr/>
-<br/>
+```text
+Runs offline in any browser; enforces minimum context and outputs copy-ready structured prompts.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Pure HTML5/CSS3/JS. Can be extended with preset templates and Vertex AI / Gemini API test runner.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Projeto desenvolvido como implementação prática do curso "Fundamentos de Inteligência Artificial Generativa" (Google Cloud) do SENAI. O objetivo acadêmico foi compreender como os Modelos de Linguagem Grande (LLMs) operam e como mitigar riscos como "Alucinações da IA" por meio da engenharia de prompt adequada, transitando dos paradigmas de aprendizado Zero-shot para Few-shot.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Evitar prompts vagos de uma linha que geram respostas inconsistentes em LLMs. | Aplicar anatomia de prompt (**SENAI · Google Cloud IA Generativa**: Persona, Objetivo, Contexto, Formato). | Construtor client-side validando contexto mínimo antes de montar o prompt final. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Baseado em **SENAI · Fundamentos de IA Generativa (Google Cloud)**, o PromptCraft transforma teoria de engenharia de prompts em um **construtor estruturado em 4 blocos** (`Persona`, `Objetivo`, `Contexto`, `Formato`) com validação e cópia direta.
 
-Uma ferramenta autônoma operando no lado do cliente (Client-Side) projetada para profissionais e equipes que interagem com LLMs (como ChatGPT ou Gemini). O PromptCraft Pro substitui prompts de texto livre mal estruturados, impondo um formulário arquitetônico: Persona, Objetivo, Contexto, Formato e Exemplos.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.html` | Formulário nos 4 pilares e painel de pré-visualização | `Estrutura DOM` |
+| `style.css` | Interface escura moderna e botões de ação | `Estilos UI` |
+| `app.js` | Validação de campos, montagem do prompt, cópia e limpeza | `generatePrompt, copyPrompt, clearFields` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-A lógica do sistema foi construída usando Vanilla JavaScript para impor rigorosamente a governança de IA e as melhores práticas de prompts:
+```mermaid
+flowchart LR
+    Fields["Persona + Objetivo + Contexto + Formato"] --> Val["generatePrompt()"]
+    Val --> Out["Prompt Estruturado"]
+    Out --> Copy["copyPrompt()"]
+```
 
-1. **Aplicação de Contexto:** O motor JS bloqueia a geração do prompt se os campos centrais 'Objetivo' e 'Contexto' estiverem vazios. Esta é uma estratégia de mitigação codificada contra alucinações da IA, forçando o usuário a basear o prompt em dados reais.
-2. **Templating Dinâmico:** Utiliza Template Literals (ES6) para concatenar sistematicamente campos não vazios em um bloco de texto seccionado, altamente legível e reconhecido de forma eficiente por arquiteturas baseadas em Transformadores.
-3. **Integração de Few-Shot Learning:** Ao fornecer um bloco opcional de 'Exemplos', a ferramenta permite aos usuários alterar estruturalmente o prompt de uma instrução genérica "Zero-Shot" para uma solicitação de correspondência de padrões "Few-Shot" altamente precisa.
-4. **Integração da API de Clipboard:** A API nativa `navigator.clipboard.writeText()` permite que os usuários copiem o prompt engenheirado com um único clique.
+</details>
 
-<br/>
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Fill["Preencher Campos"] --> Guard{"Contexto e Objetivo preenchidos?"}
+    Guard -- Não --> Warn["Alertar campo obrigatório"]
+    Guard -- Sim --> Build["Montar prompt delimitado e liberar Cópia"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `generatePrompt()` | Objetivo e Contexto preenchidos | Gera prompt estruturado em seções | Bloqueia geração sem contexto |
+| `copyPrompt()` | Texto gerado presente | Copia para área de transferência | Confirma cópia na interface |
+| `clearFields()` | Qualquer estado do formulário | Limpa entradas e preview | Reinicia fluxo com segurança |
 
 ## Como Executar (Deploy Local)
 
-Por ser uma aplicação web nativa, o sistema não exige instalação de pacotes, dependências, bancos de dados ou servidores.
+```powershell
+start index.html
+```
 
-1. Faça o clone deste repositório ou o download dos arquivos.
-2. Navegue até a pasta e dê um duplo clique no arquivo `index.html`.
-3. A interface abrirá automaticamente no seu navegador web padrão, totalmente pronta para interações e testes.
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Roda offline em qualquer navegador; exige contexto mínimo e gera prompts estruturados prontos para cópia.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** HTML5/CSS3/JS puros. Pode evoluir com biblioteca de presets e testes diretos via Gemini API / Vertex AI.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud">
-    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-FF0000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_SENAI_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>
