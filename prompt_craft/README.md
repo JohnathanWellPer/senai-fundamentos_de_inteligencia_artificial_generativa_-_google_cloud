@@ -162,7 +162,7 @@ Roda offline em qualquer navegador; exige contexto mínimo e gera prompts estrut
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud">
-    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-D97706?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Return to SENAI Root" />
+    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-E30613?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Return to SENAI Root" />
   </a>
   <a href="https://johnathanpereira.com.br/">
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
