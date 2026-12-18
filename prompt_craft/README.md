@@ -162,15 +162,15 @@ Roda offline em qualquer navegador; exige contexto mínimo e gera prompts estrut
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud">
-    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_SENAI_Root" />
+    <img src="https://img.shields.io/badge/Return_to_SENAI_Root-F59E0B?style=for-the-badge&logo=googlecloud&logoColor=black" alt="Return to SENAI Root" />
   </a>
   <a href="https://johnathanpereira.com.br/">
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
   <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP_TI-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP TI" />
+    <img src="https://img.shields.io/badge/UNIVESP_IT_Degree-D13239?style=for-the-badge&logo=academia&logoColor=white" alt="UNIVESP IT Degree" />
   </a>
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/ETEC_DS-D13239?style=for-the-badge&logo=github&logoColor=white" alt="ETEC DS" />
+    <img src="https://img.shields.io/badge/ETEC_Systems_Dev-0F766E?style=for-the-badge&logo=bookstack&logoColor=white" alt="ETEC Systems Dev" />
   </a>
 </div>
