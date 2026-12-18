@@ -167,4 +167,10 @@ Roda offline em qualquer navegador; exige contexto mínimo e gera prompts estrut
   <a href="https://johnathanpereira.com.br/">
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
+  <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
+    <img src="https://img.shields.io/badge/UNIVESP_TI-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP TI" />
+  </a>
+  <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
+    <img src="https://img.shields.io/badge/ETEC_DS-D13239?style=for-the-badge&logo=github&logoColor=white" alt="ETEC DS" />
+  </a>
 </div>
