@@ -65,9 +65,9 @@
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
   <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/Bachelor_of_Information_Technology_(UNIVESP)-D13239?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Bachelor of Information Technology (UNIVESP)" />
+    <img src="https://img.shields.io/badge/Bachelor_of_Information_Technology_(UNIVESP)-7A1C24?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Bachelor of Information Technology (UNIVESP)" />
   </a>
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Systems_Development_(ETEC)-B20000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Systems Development (ETEC)" />
+    <img src="https://img.shields.io/badge/Systems_Development_(ETEC)-B20000?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Systems Development (ETEC)" />
   </a>
 </div>
